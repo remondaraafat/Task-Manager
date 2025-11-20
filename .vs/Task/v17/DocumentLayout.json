@@ -1,0 +1,237 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\Maxemo\\Task\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|d:\\projects\\maxemo\\task\\task\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|solutionrelative:task\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|d:\\projects\\maxemo\\task\\task\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|solutionrelative:task\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|d:\\projects\\maxemo\\task\\task\\services\\taskitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|solutionrelative:task\\services\\taskitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|d:\\projects\\maxemo\\task\\task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|solutionrelative:task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|d:\\projects\\maxemo\\task\\task\\services\\itaskitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|solutionrelative:task\\services\\itaskitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|d:\\projects\\maxemo\\task\\task\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|solutionrelative:task\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|d:\\projects\\maxemo\\task\\task\\dtos\\taskitemreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|solutionrelative:task\\dtos\\taskitemreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|d:\\projects\\maxemo\\task\\task\\dtos\\taskitemcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|solutionrelative:task\\dtos\\taskitemcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|d:\\projects\\maxemo\\task\\task\\repositories\\taskitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|solutionrelative:task\\repositories\\taskitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|d:\\projects\\maxemo\\task\\task\\data\\taskcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|solutionrelative:task\\data\\taskcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|d:\\projects\\maxemo\\task\\task\\repositories\\itaskitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|solutionrelative:task\\repositories\\itaskitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|d:\\projects\\maxemo\\task\\task\\repositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|solutionrelative:task\\repositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|d:\\projects\\maxemo\\task\\task\\migrations\\20251120131017_globalqueryfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC164E1E-5008-4D6A-B9CF-909D9AAD0C6E}|Task\\Task.csproj|solutionrelative:task\\migrations\\20251120131017_globalqueryfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "D:\\Projects\\Maxemo\\Task\\Task\\Models\\TaskItem.cs",
+              "RelativeDocumentMoniker": "Task\\Models\\TaskItem.cs",
+              "ToolTip": "D:\\Projects\\Maxemo\\Task\\Task\\Models\\TaskItem.cs",
+              "RelativeToolTip": "Task\\Models\\TaskItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:53:15.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "D:\\Projects\\Maxemo\\Task\\Task\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "Task\\Controllers\\TasksController.cs",
+              "ToolTip": "D:\\Projects\\Maxemo\\Task\\Task\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "Task\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAD4vy8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:16:26.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaskItemService.cs",
+              "DocumentMoniker": "D:\\Projects\\Maxemo\\Task\\Task\\Services\\TaskItemService.cs",
+              "RelativeDocumentMoniker": "Task\\Services\\TaskItemService.cs",
+              "ToolTip": "D:\\Projects\\Maxemo\\Task\\Task\\Services\\TaskItemService.cs",
+              "RelativeToolTip": "Task\\Services\\TaskItemService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:14:52.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TaskItemReadDto.cs",
+              "DocumentMoniker": "D:\\Projects\\Maxemo\\Task\\Task\\Dtos\\TaskItemReadDto.cs",
+              "RelativeDocumentMoniker": "Task\\Dtos\\TaskItemReadDto.cs",
+              "ToolTip": "D:\\Projects\\Maxemo\\Task\\Task\\Dtos\\TaskItemReadDto.cs",
+              "RelativeToolTip": "Task\\Dtos\\TaskItemReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:30:49.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ITaskItemService.cs",
+              "DocumentMoniker": "D:\\Projects\\Maxemo\\Task\\Task\\Services\\ITaskItemService.cs",
+              "RelativeDocumentMoniker": "Task\\Services\\ITaskItemService.cs",
+              "ToolTip": "D:\\Projects\\Maxemo\\Task\\Task\\Services\\ITaskItemService.cs",
+              "RelativeToolTip": "Task\\Services\\ITaskItemService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwAkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:12:58.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Projects\\Maxemo\\Task\\Task\\Program.cs",
+              "RelativeDocumentMoniker": "Task\\Program.cs",
+              "ToolTip": "D:\\Projects\\Maxemo\\Task\\Task\\Program.cs",
+              "RelativeToolTip": "Task\\Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwCwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:03:56.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "D:\\Projects\\Maxemo\\Task\\Task\\Repositories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "Task\\Repositories\\GenericRepository.cs",
+              "ToolTip": "D:\\Projects\\Maxemo\\Task\\Task\\Repositories\\GenericRepository.cs",
+              "RelativeToolTip": "Task\\Repositories\\GenericRepository.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowDQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T12:25:55.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TaskItemCreateDto.cs",
+              "DocumentMoniker": "D:\\Projects\\Maxemo\\Task\\Task\\Dtos\\TaskItemCreateDto.cs",
+              "RelativeDocumentMoniker": "Task\\Dtos\\TaskItemCreateDto.cs",
+              "ToolTip": "D:\\Projects\\Maxemo\\Task\\Task\\Dtos\\TaskItemCreateDto.cs",
+              "RelativeToolTip": "Task\\Dtos\\TaskItemCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:30:28.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20251120131017_globalQueryFilter.cs",
+              "DocumentMoniker": "D:\\Projects\\Maxemo\\Task\\Task\\Migrations\\20251120131017_globalQueryFilter.cs",
+              "RelativeDocumentMoniker": "Task\\Migrations\\20251120131017_globalQueryFilter.cs",
+              "ToolTip": "D:\\Projects\\Maxemo\\Task\\Task\\Migrations\\20251120131017_globalQueryFilter.cs",
+              "RelativeToolTip": "Task\\Migrations\\20251120131017_globalQueryFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:10:17.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TaskContext.cs",
+              "DocumentMoniker": "D:\\Projects\\Maxemo\\Task\\Task\\Data\\TaskContext.cs",
+              "RelativeDocumentMoniker": "Task\\Data\\TaskContext.cs",
+              "ToolTip": "D:\\Projects\\Maxemo\\Task\\Task\\Data\\TaskContext.cs",
+              "RelativeToolTip": "Task\\Data\\TaskContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wA8AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:06:49.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TaskItemRepository.cs",
+              "DocumentMoniker": "D:\\Projects\\Maxemo\\Task\\Task\\Repositories\\TaskItemRepository.cs",
+              "RelativeDocumentMoniker": "Task\\Repositories\\TaskItemRepository.cs",
+              "ToolTip": "D:\\Projects\\Maxemo\\Task\\Task\\Repositories\\TaskItemRepository.cs",
+              "RelativeToolTip": "Task\\Repositories\\TaskItemRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:00:04.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ITaskItemRepository.cs",
+              "DocumentMoniker": "D:\\Projects\\Maxemo\\Task\\Task\\Repositories\\ITaskItemRepository.cs",
+              "RelativeDocumentMoniker": "Task\\Repositories\\ITaskItemRepository.cs",
+              "ToolTip": "D:\\Projects\\Maxemo\\Task\\Task\\Repositories\\ITaskItemRepository.cs",
+              "RelativeToolTip": "Task\\Repositories\\ITaskItemRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T12:59:04.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "D:\\Projects\\Maxemo\\Task\\Task\\Repositories\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "Task\\Repositories\\IGenericRepository.cs",
+              "ToolTip": "D:\\Projects\\Maxemo\\Task\\Task\\Repositories\\IGenericRepository.cs",
+              "RelativeToolTip": "Task\\Repositories\\IGenericRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T12:37:37.694Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
