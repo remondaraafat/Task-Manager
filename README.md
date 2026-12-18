@@ -1,33 +1,38 @@
-# Task Management System
+# ✅ Task Manager — ASP.NET Core API + Angular
 
-## Description
-Full-stack Task Management System built with ASP.NET Core Web API, SQL Server, and Angular.  
-Allows creating, updating, listing, and deleting tasks.
+A full-stack task management app: create, list, update, complete and delete tasks.
 
-## Backend
-- CRUD operations with Service & Repository layers
-- Soft delete via BaseEntity
-- Pagination support
-- DTOs for API responses
-- SQL Server database (hosted)
-- Validation & proper HTTP status codes
+## ✨ Backend features
 
-## Frontend
-- Angular with Angular Material
-- Reactive forms for Add/Update Task
-- Task List, Task Details, Add Task, Update Task pages
-- API integration with HttpClient
-- Minor state management using BehaviorSubject
+- REST API: `GET /api/Tasks` (paginated), `GET /api/Tasks/{id}`, `POST`, `PUT /api/Tasks/{id}`, `DELETE /api/Tasks/{id}`
+- **Service + Repository layers**: controllers never touch `DbContext` directly
+- **Soft delete**: `BaseEntity.IsDeleted` + an EF Core **global query filter** (`HasQueryFilter(t => !t.IsDeleted)`), so deleted tasks disappear from every query automatically
+- **Pagination** with `pageNumber` / `pageSize`
+- DTOs for requests and responses, validation, correct HTTP status codes
+- CORS configured for the Angular client
 
-## Database
-- Hosted SQL Server
-- Tasks table: Id, Title, Description, IsCompleted, CreatedAt
+## 🖥 Frontend
 
-## Deployment
-- Frontend and backend hosted locally
-- Connection string points to the global hosted database
+- Angular + Angular Material
+- Reactive forms for add / update
+- Task list, task details, add and update pages
+- `HttpClient` API integration, light state management with `BehaviorSubject`
 
-## Notes
-- No migrations needed (global DB)
-- Login credentials for DB provided
+## 🗄 Database
 
+SQL Server, `TaskItems` table: `Id`, `Title`, `Description`, `IsCompleted`, `CreatedAt`, `IsDeleted`.
+Bonus query, all completed tasks created this month: [`Return_all_completed_tasks_created_this_month_query.sql`](Return_all_completed_tasks_created_this_month_query.sql)
+
+## 🛠 Tech Stack
+
+`.NET 8` · `ASP.NET Core Web API` · `Entity Framework Core` · `SQL Server` · `Angular` · `Angular Material` · `RxJS`
+
+## 🚀 Getting Started
+
+```bash
+git clone https://github.com/remondaraafat/Task-Manager.git
+cd Task-Manager/Task
+dotnet user-secrets set "ConnectionStrings:DefaultConnection" "Server=.;Database=TaskManager;Trusted_Connection=True;TrustServerCertificate=True"
+dotnet ef database update
+dotnet run
+```
